@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod 755 /home/quanle/.claude)",
+      "Bash(mkdir -p /home/quanle/.claude/session-env)",
+      "Bash(echo \"EXIT:$?\")"
+    ],
+    "additionalDirectories": [
+      "/home/quanle/.claude"
+    ]
+  }
+}

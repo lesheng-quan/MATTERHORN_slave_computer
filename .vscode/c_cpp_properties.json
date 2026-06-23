@@ -1,0 +1,23 @@
+{
+    "configurations": [
+        {
+            "name": "STM32",
+            "compileCommands": "${workspaceFolder}/build/Debug/compile_commands.json",
+            "intelliSenseMode": "linux-gcc-x64",
+            "cStandard": "c99",
+            "cppStandard": "c++23",
+            "includePath": [
+                "${default}",
+                "/home/quanle/cubeproject/MATTORHORN_CAN1/Drivers/STM32F4xx_HAL_Driver/Src",
+                "/home/quanle/cubeproject/MATTORHORN_CAN1/Drivers/STM32F4xx_HAL_Driver/Inc",
+                "/home/quanle/cubeproject/MATTORHORN_CAN1/Core/Inc",
+                "/home/quanle/cubeproject/MATTORHORN_CAN1/Core/Src",
+                "/usr/lib/gcc/x86_64-linux-gnu/11/include",
+                "/usr/include/x86_64-linux-gnu",
+                "/usr/include"
+            ],
+            "compilerPath": "/usr/bin/gcc"
+        }
+    ],
+    "version": 4
+}
